@@ -1,9 +1,9 @@
 cask "openquack" do
-  version "2.0.0-alpha.22"
+  version "2.0.0-alpha.23"
   # Set per-release by scripts/make_dmg.sh — paste the printed value in
   # before each tag is pushed. `:no_check` is the placeholder while no
   # release has been tagged yet.
-  sha256 "cab5421c9b5f251753058df40e118130a13dd7b43fcd0d93022c848d4baa8186"
+  sha256 "019b7068c3dac49ad15a6cd70a1150deb509daf31da1274600d14908444608bf"
 
   url "https://github.com/larryxiao/openquack/releases/download/v#{version}/OpenQuack-#{version}.dmg"
   name "OpenQuack"

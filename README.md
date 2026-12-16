@@ -30,9 +30,10 @@ Voice dictation for macOS. Nothing leaves your device by default — audio, text
 
 > 📢 **What's new** — full notes on the [Releases page →](https://github.com/larryxiao/openquack/releases)
 >
+> - 🎙️ **[v2.0.0-alpha.23](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.23) — choose where to transcribe.** Dictation stays on your Mac by default. You can now send recordings to an OpenAI-compatible endpoint you configure, with optional Cloudflare Access sign-in. The recording overlay shows when remote transcription is active.
 > - 🎛️ **[v2.0.0-alpha.22](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.22) — tune how AI cleans up your words.** The on-device polish system prompt is now editable in Settings (with a reset button), so you can steer things like CJK/Latin spacing or fixing ASR mishears in your own words. Plus the recording overlay now follows you to whichever Space you're on, and your saved history limit applies from the moment the app launches.
 > - ✨ **[v2.0.0-alpha.21](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.21) — faster transcription + opt-in AI polish.** ANE performance restored (transcription speed regression fixed), plus onboarding now walks you through enabling on-device LLM polish so you can try it without hunting through settings.
-> - 🛡️ **[v2.0.0-alpha.20](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.20) — it doesn't freeze on you anymore.** If your mic changes mid-recording — AirPods connecting, switching devices — OpenQuack stops cleanly and keeps what you said instead of locking up. Plus on-device transcript polish, in-app model switching, and a faster first launch.
+
 ## What it is
 
 OpenQuack is a tiny menu-bar app for macOS. Press a hotkey, speak, press it again — your transcript appears at the cursor. Wherever you can type, you can talk.

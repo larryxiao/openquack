@@ -21,9 +21,9 @@ macOS 上的语音听写工具。默认一切都不离开你的设备 —— 音
 
 > 📢 **更新日志** —— 完整发布说明见 [Releases 页面 →](https://github.com/larryxiao/openquack/releases)
 >
+> - 🎙️ **[v2.0.0-alpha.23](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.23) —— 可选远程转写。** 听写默认在 Mac 本机完成。你也可以指定兼容 OpenAI 接口的转写服务，并通过 Cloudflare Access 登录。启用远程转写后，录音浮层会显示远程标识。
 > - 🎛️ **[v2.0.0-alpha.22](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.22) —— 让 AI 润色按你的想法来。** 本地润色的系统提示词现在可以在"设置"里直接编辑(带一键恢复默认),想让它更好地处理中英混排空格,或修正听写误判,自己写规则就行。录音浮层现在会跟到你当前所在的 Space,保存的历史记录条数上限也从启动那一刻就生效了。
 > - ✨ **[v2.0.0-alpha.21](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.21) —— 转写更快,AI 润色可选开启。** ANE 性能问题修复(转写速度回归解决),首次设置流程现在会引导你开启本地 LLM 润色,不用自己去翻设置。
-> - 🛡️ **[v2.0.0-alpha.20](https://github.com/larryxiao/openquack/releases/tag/v2.0.0-alpha.20) —— 不会再卡死了。** 录音过程中麦克风变化(比如 AirPods 连接、切换设备),OpenQuack 现在会干净地停止并保留你已经说的内容,而不是卡住。另外还有本地转写润色、应用内模型切换、更快的首次启动。
 
 ## 这是什么
 
